@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build output
+**/bin/
+**/obj/
+
+# MonoGame content build output
+**/Content/bin/
+**/Content/obj/
+
+# Local IDE metadata
+*.userprefs
